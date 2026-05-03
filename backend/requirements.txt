@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+torch
+torchvision
+numpy
+scikit-learn
+python-multipart
+opencv-python-headless
+pillow
+python-dotenv
+websockets
